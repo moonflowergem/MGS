@@ -13,12 +13,28 @@
         "Moonflower Gem Scans": "/proxy/api/imgchest/chapter/o24ao993gyl"
       }
     },
+    "2": {
+      "title": "[Censored] Chapter 2",
+      "volume": "",
+      "last_updated": "1783166505",
+      "groups": {
+        "Moonflower Gem Scans": "/proxy/api/imgchest/chapter/qe4g9e9xqyj"
+      }
+    },
     "101": {
       "title": "[Decensored] Chapter 1",
       "volume": "",
       "last_updated": "1778863659",
       "groups": {
         "Moonflower Gem Scans": "/proxy/api/imgchest/chapter/6eyrzkkxk7p"
+      }
+    },
+    "102": {
+      "title": "[Deensored] Chapter 2",
+      "volume": "",
+      "last_updated": "1783166505",
+      "groups": {
+        "Moonflower Gem Scans": "/proxy/api/imgchest/chapter/qe4g9e9xqyj"
       }
     }
   }
